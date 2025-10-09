@@ -1,0 +1,548 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-image: url(./img/IMAGE.png);
+    width: 100%;
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 1500px;
+    margin: auto;
+    margin-bottom: 40px;
+
+
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+
+
+
+}
+
+.menu li {
+    margin-left: 50px;
+    font-size: 20px;
+    color: #ffffff;
+    list-style: none;
+    padding-top: 50px;
+    font-weight: 400;
+}
+
+.soz {
+    display: flex;
+    justify-content: center;
+    padding-top: 320px;
+}
+
+.text {
+    color: #ffffff;
+    font-size: 68px;
+    font-weight: 400;
+}
+
+.text span {
+    margin-left: 50px;
+}
+
+.secshn {
+    max-width: 1500px;
+    margin: auto;
+}
+
+.section {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.ssoz2 {
+    margin-top: -100px;
+}
+
+
+
+.img10 {
+    position: relative;
+
+}
+
+.img5 {
+    position: absolute;
+    left: -250px;
+    top: 250px;
+}
+
+.img6 {
+    position: absolute;
+    top: 350px;
+    left: 120px;
+}
+
+.text2 {
+    margin-top: 200px;
+    margin-left: 84px;
+    font-size: 68px;
+    font-weight: 400;
+}
+
+.text3 {
+    margin-top: 50px;
+    margin-left: 84px;
+    font-family: cursive;
+    line-height: 26px;
+    font-size: 19px;
+}
+
+.about {
+    margin-top: 50px;
+    margin-left: 84px;
+    padding: 10px 25px;
+    font-size: 15px;
+    background: none;
+    border-radius: 25px;
+    border: 2px solid black;
+
+}
+
+.collec {
+    margin-left: 20px;
+}
+
+
+.secshn2 {
+    max-width: 1500px;
+    margin: auto;
+    width: 100%;
+    height: 900px;
+    margin-top: 120px;
+    background: #E5E2DE;
+
+}
+
+.title {
+    margin-left: 84px;
+    padding-top: 110px;
+    font-size: 68px;
+    font-weight: 400;
+
+}
+
+.menu2 {
+    display: flex;
+    margin-top: 30px;
+    margin-left: 44px;
+
+}
+
+.menu2 li {
+    margin-left: 40px;
+    list-style: none;
+    font-family: cursive;
+
+}
+
+.menu3 {
+    margin-left: 83px;
+    list-style: none;
+    font-family: cursive;
+}
+
+
+.clap {
+    position: relative;
+    margin-top: 30px;
+}
+
+.clap-img {
+    padding-left: 83px;
+}
+
+.clap-text {
+    position: absolute;
+    left: 300px;
+    top: 160px;
+    color: #ffffff;
+    font-size: 45px;
+    font-weight: 400;
+
+}
+
+
+
+.clap2 {
+    display: flex;
+    justify-content: end;
+    position: relative;
+}
+
+.clap2-img {
+    margin-top: -550px;
+    margin-left: 100px;
+
+}
+
+.clap2-soz {
+    margin-top: 20px;
+    color: #20201f;
+    font-weight: 400;
+    font-family: cursive;
+}
+
+.clap-soz {
+    margin-top: 20px;
+    color: #20201f;
+    font-weight: 400;
+    font-family: cursive;
+
+}
+
+.section4 {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(./img/IMAGE\ \(7\).png);
+    background-repeat: no-repeat;
+    background-position: right center;
+    background-size: 50%;
+    width: 100%;
+    height: 800px;
+}
+
+
+.secshn4 {
+    padding-top: 80px;
+    padding-left: 190px;
+
+}
+
+
+.find-text {
+    font-size: 68px;
+    font-weight: 400;
+}
+
+.find-text2 {
+    padding-top: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: cursive;
+    line-height: 45px;
+}
+
+.your {
+    padding-top: 30px;
+
+
+}
+
+.input2 {
+    width: 250px;
+    height: 50px;
+    border-radius: 6px;
+    padding-left: 20px;
+    border: 1px solid black;
+
+}
+
+.search {
+    margin-top: 30px;
+    padding: 10px 30px;
+    background: none;
+    border-radius: 30px;
+    outline: none;
+    border: 2px solid black;
+}
+
+.section5 {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(./img/Rectangle\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 800px;
+
+}
+
+.secshn5-img {
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+}
+
+.ssecshn-text {
+    color: white;
+}
+
+.secshn5-img {
+    position: relative;
+
+}
+
+.secshn-img1 {
+    position: absolute;
+    left: 70px;
+    top: -553px;
+}
+
+.secshn-img2 {
+    position: absolute;
+    left: 1250px;
+    top: -490px;
+}
+
+.secshn-img3 {
+    position: absolute;
+    top: -5px;
+    left: 1150px;
+}
+
+.ssecshn-text {
+    text-align: center;
+
+
+}
+
+.secsfn5-text {
+    padding-top: 300px;
+    font-size: 80px;
+    font-weight: 400;
+}
+
+.secsfn5-btn {
+    margin-top: 30px;
+    padding: 10px 25px;
+    font-size: 15px;
+    background: none;
+    border-radius: 25px;
+    color: white;
+    border: 2px solid white;
+}
+
+.section6 {
+    max-width: 1500px;
+    margin: auto;
+}
+
+
+.secshn6-text {
+    text-align: center;
+    margin-top: 150px;
+    line-height: 80px;
+    font-weight: 400;
+    font-size: 60px;
+
+}
+
+.secshn6-btn {
+    padding: 10px 25px;
+    font-size: 15px;
+    background: none;
+    border-radius: 25px;
+    margin-left: 700px;
+    margin-top: 30px;
+    border: 2px solid black;
+}
+
+.section7 {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(./img/IMAGE\ \(12\).png);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 800px;
+    background-size: 50%;
+    margin-top: 90px;
+}
+
+.secshn7 {
+    background-image: url(./img/Rectangle\ \(2\).png);
+    background-repeat: no-repeat;
+    background-position: right center;
+    /* background-size: 50%; */
+    width: 100%;
+    height: 800px;
+
+}
+
+.secshn7-text2 {
+    text-align: center;
+    padding-left: 400px;
+    padding-top: 300px;
+}
+
+
+.secshn7-text {
+    font-size: 68px;
+    font-weight: 400;
+}
+
+.secshn7-text1 {
+    margin-top: 30px;
+    font-weight: 400;
+    font-family: cursive;
+
+}
+
+.secsfn7-btn {
+    margin-top: 20px;
+    padding: 10px 25px;
+    font-size: 15px;
+    background: none;
+    border-radius: 25px;
+    border: 2px solid black;
+}
+
+.section8 {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(./img/IMAGE\ \(13\).png);
+    background-repeat: no-repeat;
+    background-size: 40%;
+    width: 100%;
+    height: 800px;
+}
+
+.section9 {
+    max-width: 1500px;
+    margin: auto;
+    background-image: url(./img/Rectangle\ \(3\).png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 200px;
+}
+
+.catalogue {
+    padding-top: 50px;
+    padding-left: 55px;
+    font-weight: 400;
+    font-size: 30px;
+    color: #20201f;
+}
+
+.email {
+    display: flex;
+    align-items: center;
+    display: block;
+    margin-left: 700px;
+    margin-top: -80px;
+    line-height: 40px;
+}
+
+label,
+input {
+    display: block;
+}
+
+.ford {
+    padding: 10px 40px;
+    background: none;
+    border-radius: 14px;
+    list-style: none;
+    border: 1px solid black;
+
+}
+
+.ford2 {
+    margin-top: 10px;
+    padding: 5px 70px;
+    border-radius: 14px;
+    background: none;
+    font-size: 15px;
+    border: 1px solid black;
+}
+
+.send9 {
+
+    padding: 10px 25px;
+    font-size: 10px;
+    background: none;
+    border-radius: 25px;
+    margin-left: 370px;
+    border: 2px solid black;
+
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+footer {
+    max-width: 1500px;
+    margin: auto;
+    background: #111;
+    width: 100%;
+    height: 400px;
+    color: #fff;
+    padding: 40px 50px;
+
+}
+
+.footer-container {
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+.footer-logo h2 {
+    font-size: 30px;
+    margin: 0;
+    color: #bbb;
+}
+
+.footer-columns {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.footer-col h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.footer-col p {
+    font-size: 13px;
+    margin: 5px 0;
+    cursor: pointer;
+    color: #ddd;
+}
+
+.footer-col p:hover {
+    color: #fff;
+}
+
+
+.social-icons a {
+    text-decoration: none;
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    color: #fff;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+
+.footer-bottom {
+    margin-top: 30px;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #bbb;
+}
